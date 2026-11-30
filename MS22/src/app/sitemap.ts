@@ -8,7 +8,7 @@ import {
 import { BaseURL } from "@/static/data";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = BaseURL || "https://mishrashardendu22.is-a.dev";
+  const baseUrl = BaseURL || "https://mishrashardendu22.dev";
 
   // Static routes
   const routes: MetadataRoute.Sitemap = [
