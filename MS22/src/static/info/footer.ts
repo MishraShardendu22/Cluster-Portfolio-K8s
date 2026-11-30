@@ -17,31 +17,31 @@ import {
 
 export const QuickLinks = {
   Social_Media: {
-    url: "https://mishrashardendu22.is-a.dev/links",
+    url: "https://mishrashardendu22.dev/links",
     icon: Link,
   },
   RSS_Feed: {
-    url: "https://mishrashardendu22.is-a.dev/feed.xml",
+    url: "https://mishrashardendu22.dev/feed.xml",
     icon: Rss,
   },
   Project: {
-    url: "https://mishrashardendu22.is-a.dev/projects",
+    url: "https://mishrashardendu22.dev/projects",
     icon: Briefcase,
   },
   Certification: {
-    url: "https://mishrashardendu22.is-a.dev/certificates",
+    url: "https://mishrashardendu22.dev/certificates",
     icon: PackagePlus,
   },
 };
 
 export const MyWebsites = {
   adminPortal: {
-    url: "https://admin.mishrashardendu22.is-a.dev",
+    url: "https://admin.mishrashardendu22.dev",
     icon: ShieldCheck,
     name: "Admin Portal",
   },
   techBlog: {
-    url: "https://blogs.mishrashardendu22.is-a.dev",
+    url: "https://blog.mishrashardendu22.dev",
     icon: Book,
     name: "Blog Website",
   },
@@ -63,7 +63,7 @@ export const SocialMedia = {
     icon: TwitterIcon,
   },
   LinkedIn: {
-    url: "https://www.linkedin.com/in/shardendumishra22",
+    url: "https://www.linkedin.com/in/mishrashardendu22",
     icon: LinkedinIcon,
   },
   YouTube: {

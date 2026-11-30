@@ -12,7 +12,7 @@
 
 **Professional portfolio website showcasing software development projects, experience, skills, and certifications.**
 
-[Live Demo](https://mishrashardendu22.is-a.dev) • [Blog](https://blogs.mishrashardendu22.is-a.dev/read) • [Admin Panel](http://admin.mishrashardendu22.is-a.dev) • [Backend Repo](https://github.com/MishraShardendu22/MishraShardendu22-Backend-PersonalWebsite)
+[Live Demo](https://mishrashardendu22.dev) • [Blog](https://blog.mishrashardendu22.dev) • [Admin Panel](https://admin.mishrashardendu22.dev) • [Backend Repo](https://github.com/MishraShardendu22/MishraShardendu22-Backend-PersonalWebsite)
 
 </div>
 
@@ -281,7 +281,7 @@ Create a `.env` file in the root directory with the following variables:
 
 ```env
 # Base URLs
-NEXT_PUBLIC_BASE_URL=https://mishrashardendu22.is-a.dev
+NEXT_PUBLIC_BASE_URL=https://mishrashardendu22.dev
 NEXT_PUBLIC_BACKEND_URL=https://portfolio-backend-2iw4.onrender.com
 
 # GitHub Configuration
@@ -310,9 +310,9 @@ This portfolio is part of a complete ecosystem:
 
 | Project | Technology | Purpose | URL |
 |---------|-----------|---------|-----|
-| **Portfolio** (This repo) | Next.js 16 | Main portfolio website | [mishrashardendu22.is-a.dev](https://mishrashardendu22.is-a.dev) |
-| **Blog** | Svelte 5 | Technical blog | [blogs.mishrashardendu22.is-a.dev](https://blogs.mishrashardendu22.is-a.dev/read) |
-| **Admin Panel** | Preact | Content management | [admin.mishrashardendu22.is-a.dev](http://admin.mishrashardendu22.is-a.dev) |
+| **Portfolio** (This repo) | Next.js 16 | Main portfolio website | [mishrashardendu22.dev](https://mishrashardendu22.dev) |
+| **Blog** | Svelte 5 | Technical blog | [blog.mishrashardendu22.dev](https://blog.mishrashardendu22.dev) |
+| **Admin Panel** | Preact | Content management | [admin.mishrashardendu22.dev](https://admin.mishrashardendu22.dev) |
 | **Backend API** | Go/Fiber | Portfolio REST API | [GitHub Repo](https://github.com/MishraShardendu22/MishraShardendu22-Backend-PersonalWebsite) |
 
 ---
@@ -389,7 +389,7 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 **Shardendu Mishra**
 
 - **Email**: <mishrashardendu221@gmail.com>
-- **Website**: [mishrashardendu22.is-a.dev](https://mishrashardendu22.is-a.dev)
+- **Website**: [mishrashardendu22.dev](https://mishrashardendu22.dev)
 - **LinkedIn**: [linkedin.com/in/shardendu-mishra](https://linkedin.com/in/shardendu-mishra)
 - **GitHub**: [@MishraShardendu22](https://github.com/MishraShardendu22)
 - **Twitter**: [@Shardendu_M](https://twitter.com/Shardendu_M)

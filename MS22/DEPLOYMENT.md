@@ -56,7 +56,7 @@ vercel --prod
 ### Custom Domain
 
 1. Go to Project Settings → Domains
-2. Add your domain (e.g., `mishrashardendu22.is-a.dev`)
+2. Add your domain (e.g., `mishrashardendu22.dev`)
 3. Configure DNS records as shown
 4. Wait for SSL certificate provisioning
 
@@ -152,7 +152,7 @@ pm2 startup
    ```nginx
    server {
        listen 80;
-       server_name mishrashardendu22.is-a.dev;
+       server_name mishrashardendu22.dev;
 
        location / {
            proxy_pass http://localhost:3000;

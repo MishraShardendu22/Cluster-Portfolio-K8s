@@ -37,7 +37,7 @@ const navItems: NavItem[] = [
   { name: "Contact", href: "/#contact", icon: Mail },
   {
     name: "Blog",
-    href: "https://blogs.mishrashardendu22.is-a.dev/read",
+    href: "https://blog.mishrashardendu22.dev",
     icon: FileText,
   },
 ];

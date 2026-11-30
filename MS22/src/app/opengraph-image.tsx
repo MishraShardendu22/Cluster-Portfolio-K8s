@@ -107,7 +107,7 @@ export default async function Image() {
           color: "#4b5563",
         }}
       >
-        mishrashardendu22.is-a.dev
+        mishrashardendu22.dev
       </div>
     </div>,
     {

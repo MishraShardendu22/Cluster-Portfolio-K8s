@@ -59,7 +59,7 @@ export default function LinksPage() {
     {
       name: "Portfolio",
       username: "@MishraShardendu22",
-      url: "https://mishrashardendu22.is-a.dev",
+      url: "https://mishrashardendu22.dev",
       icon: <Globe className="w-6 h-6" />,
       category: "projects",
       color: "from-cyan-500 to-blue-600",
@@ -86,8 +86,8 @@ export default function LinksPage() {
     },
     {
       name: "LinkedIn",
-      username: "@shardendumishra22",
-      url: "https://www.linkedin.com/in/shardendumishra22/",
+      username: "@mishrashardendu22",
+      url: "https://www.linkedin.com/in/mishrashardendu22/",
       icon: <Linkedin className="w-6 h-6" />,
       category: "social",
       color: "from-blue-600 to-blue-800",
@@ -159,8 +159,8 @@ export default function LinksPage() {
     // Coding Platforms
     {
       name: "LeetCode",
-      username: "@ShardenduMishra22",
-      url: "https://leetcode.com/u/ShardenduMishra22/",
+      username: "@MishraShardendu22",
+      url: "https://leetcode.com/u/MishraShardendu22/",
       icon: <Trophy className="w-6 h-6" />,
       category: "coding",
       color: "from-yellow-500 to-orange-600",
@@ -169,8 +169,8 @@ export default function LinksPage() {
     // Projects
     {
       name: "Tech Blog",
-      username: "blogs.mishrashardendu22.is-a.dev",
-      url: "https://blogs.mishrashardendu22.is-a.dev",
+      username: "blog.mishrashardendu22.dev",
+      url: "https://blog.mishrashardendu22.dev",
       icon: <BookOpen className="w-6 h-6" />,
       category: "projects",
       color: "from-green-500 to-emerald-600",

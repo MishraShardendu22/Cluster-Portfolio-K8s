@@ -103,7 +103,7 @@ export async function POST(request: NextRequest) {
                 PORTFOLIO CONTACT SYSTEM
             </p>
             <p style="margin: 0; color: #a0a0a0; font-size: 11px;">
-                mishrashardendu22.is-a.dev
+                mishrashardendu22.dev
             </p>
         </div>
     </div>

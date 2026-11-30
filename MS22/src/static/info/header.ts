@@ -25,7 +25,7 @@ export const SocialLinks = {
     icon: Github,
   },
   LinkedIn: {
-    url: "https://www.linkedin.com/in/shardendumishra22",
+    url: "https://www.linkedin.com/in/mishrashardendu22",
     icon: Linkedin,
   },
   resume: {
